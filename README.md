@@ -4,7 +4,7 @@ A small directional antenna **on the aircraft** that keeps pointing at the pilot
 Two servos (PAN + TILT) are driven directly by the flight controller running a modified INAV.
 Nothing on the ground: no tracker station, no telemetry link, no extra GPS, no extra board.
 
-▶️ **Video:** [TODO: YouTube link]
+▶️ **Video:** https://youtu.be/iQBtBDhjlOk
 
 > ⚠️ **Unofficial and experimental.** This is a modified INAV 9.1.0, not an official INAV release.
 > It has only been tested on the hardware listed below. Use it at your own risk.
@@ -36,7 +36,7 @@ Designed for long-range cruising, not for freestyle.
 | | |
 |---|---|
 | Source code | [`bonesyard/inav`, branch `antenna-tracker-9.1.0`](https://github.com/bonesyard/inav/tree/antenna-tracker-9.1.0) |
-| Ready-made hex | [Releases](TODO) — currently **MATEKH743** only |
+| Ready-made hex | [Releases](https://github.com/bonesyard/inav-antenna-tracker/releases) — currently **MATEKH743** only |
 | Base | Official INAV 9.1.0 (tag `9.1.0`) |
 | License | GPL-3.0, same as INAV |
 
